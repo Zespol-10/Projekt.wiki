@@ -13,5 +13,5 @@ Oprócz tego proponujemy nowe funkcjonalności:
 * wyszukiwanie wyrażenia regularnego (tylko dla pewnego podzbioru wyrażeń regularnych, bo oczywiście implementacja pełnego standardu wyrażeń regularnych nie jest na nasze siły)
 * kompresja tekstu za pomocą kodowania Huffmana
 * szyfr płotkowy
-* szyfrowanie RSA (jak starczy czasu)
-* rozpoznawanie języka za pomocą naiwnego klasyfikatora Bayesa - dla kilku języków, np. polskiego, angielskiego, niemieckiego, czeskiego, fińskiego, hiszpańskiego, francuskiego (powinno działać dla odpowiednio długich tekstów).1. 
+* szyfrowanie RSA
+* rozpoznawanie języka za pomocą naiwnego klasyfikatora Bayesa - dla kilku języków, np. polskiego, angielskiego, niemieckiego, czeskiego, fińskiego, hiszpańskiego, francuskiego (powinno działać dla odpowiednio długich tekstów).
